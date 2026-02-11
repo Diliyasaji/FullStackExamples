@@ -1,0 +1,14 @@
+C:\projects\PracticalWorks\Practicals\bin\Debug\net8.0\Practicals.exe
+C:\projects\PracticalWorks\Practicals\bin\Debug\net8.0\Practicals.deps.json
+C:\projects\PracticalWorks\Practicals\bin\Debug\net8.0\Practicals.runtimeconfig.json
+C:\projects\PracticalWorks\Practicals\bin\Debug\net8.0\Practicals.dll
+C:\projects\PracticalWorks\Practicals\bin\Debug\net8.0\Practicals.pdb
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.AssemblyInfoInputs.cache
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.AssemblyInfo.cs
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.csproj.CoreCompileInputs.cache
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.dll
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\refint\Practicals.dll
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.pdb
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\Practicals.genruntimeconfig.cache
+C:\projects\PracticalWorks\Practicals\obj\Debug\net8.0\ref\Practicals.dll

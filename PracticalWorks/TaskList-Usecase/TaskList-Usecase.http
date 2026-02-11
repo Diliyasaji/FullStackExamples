@@ -1,0 +1,6 @@
+@TaskList_Usecase_HostAddress = http://localhost:5020
+
+GET {{TaskList_Usecase_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
